@@ -276,7 +276,7 @@ public:
 		cout << "Enter education city: "; cin >> education_city;
 		cout << "Enter education country : "; cin >> education_country;
 		cout << "Enter group name : "; cin >> group_name;
-		cout << "Enter group name : "; cin >> group_name;
+		
 	}
 
 	void Print()
