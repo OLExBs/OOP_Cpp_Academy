@@ -327,5 +327,6 @@ int main()
 		cout << "\n\n Copy constructor " << endl;
 		Student copy(st3);
 		copy.Print();
+		
 	}
 }
