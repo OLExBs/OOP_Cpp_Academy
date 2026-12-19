@@ -18,5 +18,8 @@
     <ClCompile Include="ConstructorsDestructorsSPR621.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="InlineClassMethods.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
